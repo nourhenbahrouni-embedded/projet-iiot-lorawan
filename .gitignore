@@ -1,0 +1,25 @@
+# Environnement Python (se réinstalle avec : pip install -r requirements.txt)
+.venv/
+__pycache__/
+*.pyc
+
+# Données CWRU (à télécharger : voir README)
+data/*.mat
+
+# Base de données générée par l'analyse
+donnees_iiot.db*
+
+# Secrets : clés LoRaWAN et notes personnelles (NE JAMAIS PUBLIER)
+couche1/config_lorawan.json
+couche1/notes.txt
+notes.txt
+
+# ChirpStack : projet externe, à cloner séparément (voir README)
+chirpstack/
+
+# Documents du cours
+*.pdf
+
+# Fichiers de l'éditeur et du système
+.vscode/
+Thumbs.db

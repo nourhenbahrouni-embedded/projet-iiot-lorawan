@@ -1,0 +1,8 @@
+{
+  "serveur": "127.0.0.1",
+  "port": 1700,
+  "gateway_id": "1122334455667788",
+  "dev_eui": "0a00000000000001",
+  "join_eui": "0000000000000000",
+  "app_key": "REMPLACER_PAR_VOTRE_APPKEY_32_CARACTERES"
+}
